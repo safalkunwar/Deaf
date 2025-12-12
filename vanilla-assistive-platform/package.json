@@ -1,0 +1,14 @@
+{
+  "name": "vanilla-assistive-platform",
+  "version": "1.0.0",
+  "description": "Real-time audio-to-text and animation relay",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "dotenv": "^16.4.1"
+  }
+}

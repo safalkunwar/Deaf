@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sura - Assistive Communication</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Import Map for Three.js -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Left Panel: Communication -->
+        <section class="comm-panel">
+            <header>
+                <h1>Sura</h1>
+                <div class="status-indicator" id="connectionStatus">Disconnected</div>
+            </header>
+
+            <div class="chat-area" id="chatArea">
+                <div class="message system">
+                    Welcome. Press "Start Listening" to begin.
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="visualizer">
+                    <canvas id="audioVisualizer"></canvas>
+                </div>
+                <button id="recordBtn" class="btn-primary">
+                    <span class="icon">🎙️</span> Start Listening
+                </button>
+            </div>
+        </section>
+
+        <!-- Right Panel: Avatar -->
+        <section class="avatar-panel">
+            <div id="avatarContainer"></div>
+            <div class="overlay-info">
+                <div class="debug-info">
+                    <p>Vol: <span id="volDisplay">0</span></p>
+                    <p>Emotion: <span id="emoDisplay">Neutral</span></p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Main Logic -->
+    <script type="module" src="app.js"></script>
+</body>
+</html>
